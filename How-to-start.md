@@ -1,7 +1,7 @@
 Welcome to the HttpPaketsToCurl wiki!
 
 
-# How To Start // Installation
+# How to start // Installation
 
 Create a folder in your webserver
 cd /var/www
