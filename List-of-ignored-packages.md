@@ -1,4 +1,4 @@
-#Following FileExtensions will be ignored
+# Following FileExtensions will be ignored
 
 * .png
 * .jpg
